@@ -1,5 +1,5 @@
 Welcome to the DateLeaf wiki!<br>
-우리는 Imaginer, 상상자들 입니다.
+우리는 'Imaginer', 어떤 재밌는 것을 만들어볼까 상상하는 '상상자들' 입니다.
 
 # Date Leaf
 Date Leaf는 ‘날짜‘와 ‘잎사귀‘를 결합하여 일상 속 각자의 일정이 잎사귀처럼 하나하나 소중함을 강조하는 뜻으로<br>
