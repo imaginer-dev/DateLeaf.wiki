@@ -2,3 +2,6 @@ Welcome to the DateLeaf wiki!<br>
 우리는 Imaginer, 상상자들 입니다.
 
 # Date Leaf
+Date Leaf는 ‘날짜‘와 ‘잎사귀‘를 결합하여 일상 속 각자의 일정이 잎사귀처럼 하나하나 소중함을 강조하는 뜻으로<br>
+간편하고 빠르게 **모임 가능한 날짜**를 자동으로 **알려주는 스케줄러** 웹앱서비스입니다.
+![Main Intro Page](https://github.com/imaginer-dev/DateLeaf/assets/81802112/98b6d4c0-825a-48de-a68e-410dca88b654)
